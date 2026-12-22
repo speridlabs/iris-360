@@ -1,0 +1,86 @@
+[
+  {
+    "prompt": "a world made of candy",
+    "images": [],
+    "variant": "dev",
+    "seed": 1033,
+    "panorama": "idea-candy.jpg"
+  },
+  {
+    "prompt": "a narrow street in Lisbon with a yellow tram",
+    "images": [],
+    "variant": "dev",
+    "seed": 1056,
+    "panorama": "out-lisbon.jpg"
+  },
+  {
+    "prompt": "A mountain lake at noon, seen from a wooden jetty. In front of me, the lake stretches to a wall of grey cliffs with a thin waterfall. On my right, a red rowing boat is tied to the jetty beside a coil of fishing net. Behind me, a log cabin with a stone chimney and a green door stands among pine trees. On my left, a pebble beach with a campfire ring and two folding chairs. Above, a clear blue sky with one small cloud. Below, the grey planks of the jetty, wet near the edge.",
+    "images": [],
+    "variant": "dev",
+    "seed": 1042,
+    "panorama": "long-jetty.jpg"
+  },
+  {
+    "prompt": "una biblioteca universitaria con mesas largas de madera",
+    "images": [],
+    "variant": "dev",
+    "seed": 1050,
+    "panorama": "es-biblioteca.jpg"
+  },
+  {
+    "prompt": "a small village church",
+    "images": [],
+    "variant": "dev",
+    "seed": 1002,
+    "panorama": "int-church.jpg"
+  },
+  {
+    "prompt": "a desert canyon",
+    "images": [],
+    "variant": "dev",
+    "seed": 1057,
+    "panorama": "out-canyon.jpg"
+  },
+  {
+    "prompt": "la plaza mayor de un pueblo castellano",
+    "images": [],
+    "variant": "dev",
+    "seed": 1049,
+    "panorama": "es-plaza.jpg"
+  },
+  {
+    "prompt": "A Victorian study at night. In front: a mahogany desk with a green banker's lamp, an inkwell and an open letter. Right: a wall of bookshelves with a rolling ladder. Behind: a fireplace of black marble with a clock on the mantel and an open door to a dark hallway. Left: a tall window with heavy red curtains and rain on the glass. Ceiling: dark wood panels with a small brass chandelier. Floor: a Persian rug in red and blue on dark oak boards.",
+    "images": [],
+    "variant": "dev",
+    "seed": 1043,
+    "panorama": "long-study.jpg"
+  },
+  {
+    "prompt": "una cocina de pueblo con una chimenea encendida",
+    "images": [],
+    "variant": "dev",
+    "seed": 1048,
+    "panorama": "es-cocina.jpg"
+  },
+  {
+    "prompt": "a city under the sea",
+    "images": [],
+    "variant": "dev",
+    "seed": 1035,
+    "panorama": "idea-undersea.jpg"
+  },
+  {
+    "prompt": "a dragon's lair",
+    "images": [],
+    "variant": "dev",
+    "seed": 1032,
+    "panorama": "idea-dragon.jpg"
+  },
+  {
+    "prompt": "a treehouse village",
+    "images": [],
+    "variant": "dev",
+    "seed": 1034,
+    "panorama": "idea-treehouse.jpg"
+  }
+]

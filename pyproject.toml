@@ -1,0 +1,143 @@
+[project]
+name = "iris-360"
+version = "1.0.0"
+description = "iris-360: a 360-degree panorama from a caption, up to four photographs, or both. Inference SDK and demo."
+readme = "README.md"
+license-files = ["LICENSE.md", "LICENSE-FLUX.md"]
+requires-python = ">=3.12"
+keywords = ["panorama", "360", "equirectangular", "diffusion", "flow-matching"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Multimedia :: Graphics",
+  "Typing :: Typed",
+]
+# diffusers and transformers are pinned exactly: the sampler is proven bit-identical to the pinned
+# diffusers pipeline (tests/test_parity.py) and to the reference renders on these versions.
+dependencies = [
+  "torch>=2.13,<2.14",
+  "diffusers==0.40.0",
+  "transformers==5.15.1",
+  "huggingface-hub>=1.29,<3",
+  "safetensors>=0.8,<0.9",
+  "numpy>=2.4,<2.5",
+  "pillow>=12.3,<12.4",
+]
+
+[project.optional-dependencies]
+# Gradio 6: the 5.49.1 of the earlier releases requires pillow<12.0, and this package pins pillow 12.3.
+demo = ["gradio>=6.28,<7"]  # the Space adds `spaces` itself (space/requirements.txt)
+
+[dependency-groups]
+dev = ["pytest>=9,<10", "ruff>=0.16,<0.17", "mypy>=1.20,<2"]
+
+# torch comes from the PyTorch CUDA 13.0 wheel index on Linux, the build the models were measured with.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["iris360"]
+
+# Strict lint, format and type rules for every change: run them as AGENTS.md says.
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+required-version = ">=0.16,<0.17"
+src = [".", "tests", "demo", "examples"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+docstring-code-format = true
+
+[tool.ruff.lint]
+select = [
+  "E", "F", "W", "I", "N", "UP", "B", "A", "C4", "C90", "DTZ", "EM", "ISC", "PIE", "PTH", "RET", "RSE", "SIM", "TC",
+  "RUF", "ANN", "D", "ARG", "BLE", "PT", "S", "TRY", "PL", "PLR0911", "PLR0912", "PLR0913", "PLR0915", "PLR2004",
+  "PLW2901",
+]
+unfixable = ["F401"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.flake8-annotations]
+mypy-init-return = true
+suppress-dummy-args = true
+ignore-fully-untyped = false
+
+[tool.ruff.lint.flake8-type-checking]
+quote-annotations = true
+strict = true
+
+[tool.ruff.lint.flake8-pytest-style]
+fixture-parentheses = false
+mark-parentheses = false
+
+[tool.ruff.lint.mccabe]
+max-complexity = 8
+
+[tool.ruff.lint.pylint]
+max-args = 5
+max-positional-args = 4
+max-branches = 10
+max-returns = 5
+max-statements = 40
+max-nested-blocks = 4
+
+[tool.ruff.lint.isort]
+known-first-party = ["iris360", "tests", "examples"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["D104", "F401"]
+"tests/**/*.py" = ["S101", "S105", "S106", "S108", "PLR2004"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = [".", "demo"]  # demo/app.py imports demo/theme.py as a script does
+explicit_package_bases = true
+warn_unused_configs = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_return_any = true
+warn_unreachable = true
+strict_equality = true
+strict_equality_for_none = true
+extra_checks = true
+pretty = true
+show_error_codes = true
+untyped_calls_exclude = ["transformers", "diffusers"]
+enable_error_code = [
+  "ignore-without-code", "redundant-expr", "possibly-undefined", "truthy-bool", "truthy-iterable",
+  "unused-awaitable", "explicit-override", "unimported-reveal", "exhaustive-match",
+]
+
+[[tool.mypy.overrides]]
+module = ["tests.*"]
+allow_untyped_defs = true
+allow_untyped_calls = true
+
+[[tool.mypy.overrides]]
+module = ["gradio.*", "spaces.*"]  # the optional demo extra
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--import-mode=importlib"]
+markers = ["real_writer: runs the prompt enhancer's real writer on the tiny language model"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

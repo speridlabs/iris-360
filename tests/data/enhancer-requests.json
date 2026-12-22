@@ -1,0 +1,509 @@
+{
+ "note": "The fixed requests on which the prompt enhancer is measured: 20 interiors of different kinds, 12 that ask for words in the scene, 10 short ideas, 6 long prompts, 6 in Spanish, 6 outdoors. 'inside' says whether the place is an interior, 'texts' the words a request asks to see written, 'seed' the seed of its rewrite and its panorama.",
+ "requests": [
+  {
+   "name": "int-bedroom",
+   "group": "interior",
+   "typed": "a cozy bedroom in a farmhouse",
+   "inside": true,
+   "texts": [],
+   "seed": 1000
+  },
+  {
+   "name": "int-kitchen",
+   "group": "interior",
+   "typed": "a rustic kitchen with a wood-fired oven",
+   "inside": true,
+   "texts": [],
+   "seed": 1001
+  },
+  {
+   "name": "int-church",
+   "group": "interior",
+   "typed": "a small village church",
+   "inside": true,
+   "texts": [],
+   "seed": 1002
+  },
+  {
+   "name": "int-classroom",
+   "group": "interior",
+   "typed": "a primary school classroom",
+   "inside": true,
+   "texts": [],
+   "seed": 1003
+  },
+  {
+   "name": "int-warehouse",
+   "group": "interior",
+   "typed": "a parcel warehouse with a forklift",
+   "inside": true,
+   "texts": [],
+   "seed": 1004
+  },
+  {
+   "name": "int-factory",
+   "group": "interior",
+   "typed": "an old textile factory floor with looms",
+   "inside": true,
+   "texts": [],
+   "seed": 1005
+  },
+  {
+   "name": "int-office",
+   "group": "interior",
+   "typed": "a modern open-plan office",
+   "inside": true,
+   "texts": [],
+   "seed": 1006
+  },
+  {
+   "name": "int-lobby",
+   "group": "interior",
+   "typed": "a grand hotel lobby with a chandelier",
+   "inside": true,
+   "texts": [],
+   "seed": 1007
+  },
+  {
+   "name": "int-museum",
+   "group": "interior",
+   "typed": "a museum gallery of ancient Greek statues",
+   "inside": true,
+   "texts": [],
+   "seed": 1008
+  },
+  {
+   "name": "int-station-hall",
+   "group": "interior",
+   "typed": "a train station hall with a big clock",
+   "inside": true,
+   "texts": [],
+   "seed": 1009
+  },
+  {
+   "name": "int-pool",
+   "group": "interior",
+   "typed": "an indoor swimming pool with tiled walls",
+   "inside": true,
+   "texts": [],
+   "seed": 1010
+  },
+  {
+   "name": "int-gym",
+   "group": "interior",
+   "typed": "a boxing gym",
+   "inside": true,
+   "texts": [],
+   "seed": 1011
+  },
+  {
+   "name": "int-restaurant",
+   "group": "interior",
+   "typed": "an Italian restaurant with red checked tablecloths",
+   "inside": true,
+   "texts": [],
+   "seed": 1012
+  },
+  {
+   "name": "int-workshop",
+   "group": "interior",
+   "typed": "a carpenter's workshop",
+   "inside": true,
+   "texts": [],
+   "seed": 1013
+  },
+  {
+   "name": "int-cellar",
+   "group": "interior",
+   "typed": "a wine cellar with oak barrels",
+   "inside": true,
+   "texts": [],
+   "seed": 1014
+  },
+  {
+   "name": "int-cave",
+   "group": "interior",
+   "typed": "a crystal cave",
+   "inside": true,
+   "texts": [],
+   "seed": 1015
+  },
+  {
+   "name": "int-great-hall",
+   "group": "interior",
+   "typed": "a castle great hall with a long feast table",
+   "inside": true,
+   "texts": [],
+   "seed": 1016
+  },
+  {
+   "name": "int-theatre",
+   "group": "interior",
+   "typed": "an old theatre auditorium with red velvet seats",
+   "inside": true,
+   "texts": [],
+   "seed": 1017
+  },
+  {
+   "name": "int-laundromat",
+   "group": "interior",
+   "typed": "a laundromat at night",
+   "inside": true,
+   "texts": [],
+   "seed": 1018
+  },
+  {
+   "name": "int-ship-cabin",
+   "group": "interior",
+   "typed": "the cabin of a spaceship",
+   "inside": true,
+   "texts": [],
+   "seed": 1019
+  },
+  {
+   "name": "text-ramen",
+   "group": "text",
+   "typed": "a narrow alley at night in the rain with a ramen bar, a neon sign over its door says \"OPEN LATE\"",
+   "inside": false,
+   "texts": [
+    "OPEN LATE"
+   ],
+   "seed": 1020
+  },
+  {
+   "name": "text-cinema",
+   "group": "text",
+   "typed": "an old cinema on a street corner at dusk, its marquee reads \"IRIS 360\"",
+   "inside": false,
+   "texts": [
+    "IRIS 360"
+   ],
+   "seed": 1021
+  },
+  {
+   "name": "text-bakery",
+   "group": "text",
+   "typed": "a bakery on a Paris street corner in the morning, its awning says \"BOULANGERIE\"",
+   "inside": false,
+   "texts": [
+    "BOULANGERIE"
+   ],
+   "seed": 1022
+  },
+  {
+   "name": "text-gas",
+   "group": "text",
+   "typed": "a lonely desert gas station with a tall sign that says \"LAST STOP\"",
+   "inside": false,
+   "texts": [
+    "LAST STOP"
+   ],
+   "seed": 1023
+  },
+  {
+   "name": "text-bookshop",
+   "group": "text",
+   "typed": "the inside of an old bookshop with a hand-painted sign that says \"READ MORE\"",
+   "inside": true,
+   "texts": [
+    "READ MORE"
+   ],
+   "seed": 1024
+  },
+  {
+   "name": "text-station",
+   "group": "text",
+   "typed": "a small mountain train station, the platform sign says \"ALPENBLICK\"",
+   "inside": false,
+   "texts": [
+    "ALPENBLICK"
+   ],
+   "seed": 1025
+  },
+  {
+   "name": "text-market",
+   "group": "text",
+   "typed": "a harbour fish market with a banner that says \"FRESH TODAY\"",
+   "inside": false,
+   "texts": [
+    "FRESH TODAY"
+   ],
+   "seed": 1026
+  },
+  {
+   "name": "text-hangar",
+   "group": "text",
+   "typed": "a spaceship hangar with \"DOCK 7\" painted on the wall in huge letters",
+   "inside": true,
+   "texts": [
+    "DOCK 7"
+   ],
+   "seed": 1027
+  },
+  {
+   "name": "text-lantern",
+   "group": "text",
+   "typed": "a Japanese street at dusk with a big red lantern sign that says \"RAMEN\"",
+   "inside": false,
+   "texts": [
+    "RAMEN"
+   ],
+   "seed": 1028
+  },
+  {
+   "name": "text-diner",
+   "group": "text",
+   "typed": "a vintage roadside diner at night, a neon sign on its roof says \"COFFEE\"",
+   "inside": false,
+   "texts": [
+    "COFFEE"
+   ],
+   "seed": 1029
+  },
+  {
+   "name": "text-stadium",
+   "group": "text",
+   "typed": "a stadium players tunnel with \"WELCOME HOME\" painted across the wall",
+   "inside": true,
+   "texts": [
+    "WELCOME HOME"
+   ],
+   "seed": 1030
+  },
+  {
+   "name": "text-flowers",
+   "group": "text",
+   "typed": "a flower shop front on a cobbled street with a wooden sign that says \"FLORA\"",
+   "inside": false,
+   "texts": [
+    "FLORA"
+   ],
+   "seed": 1031
+  },
+  {
+   "name": "idea-dragon",
+   "group": "idea",
+   "typed": "a dragon's lair",
+   "inside": true,
+   "texts": [],
+   "seed": 1032
+  },
+  {
+   "name": "idea-candy",
+   "group": "idea",
+   "typed": "a world made of candy",
+   "inside": false,
+   "texts": [],
+   "seed": 1033
+  },
+  {
+   "name": "idea-treehouse",
+   "group": "idea",
+   "typed": "a treehouse village",
+   "inside": false,
+   "texts": [],
+   "seed": 1034
+  },
+  {
+   "name": "idea-undersea",
+   "group": "idea",
+   "typed": "a city under the sea",
+   "inside": false,
+   "texts": [],
+   "seed": 1035
+  },
+  {
+   "name": "idea-zen",
+   "group": "idea",
+   "typed": "a zen garden",
+   "inside": false,
+   "texts": [],
+   "seed": 1036
+  },
+  {
+   "name": "idea-lighthouse",
+   "group": "idea",
+   "typed": "a lighthouse at the end of the world",
+   "inside": false,
+   "texts": [],
+   "seed": 1037
+  },
+  {
+   "name": "idea-mars",
+   "group": "idea",
+   "typed": "a base on Mars",
+   "inside": false,
+   "texts": [],
+   "seed": 1038
+  },
+  {
+   "name": "idea-nook",
+   "group": "idea",
+   "typed": "a cozy reading nook",
+   "inside": true,
+   "texts": [],
+   "seed": 1039
+  },
+  {
+   "name": "idea-temple",
+   "group": "idea",
+   "typed": "jungle temple ruins",
+   "inside": false,
+   "texts": [],
+   "seed": 1040
+  },
+  {
+   "name": "idea-carnival",
+   "group": "idea",
+   "typed": "a carnival",
+   "inside": false,
+   "texts": [],
+   "seed": 1041
+  },
+  {
+   "name": "long-jetty",
+   "group": "long",
+   "typed": "A mountain lake at noon, seen from a wooden jetty. In front of me, the lake stretches to a wall of grey cliffs with a thin waterfall. On my right, a red rowing boat is tied to the jetty beside a coil of fishing net. Behind me, a log cabin with a stone chimney and a green door stands among pine trees. On my left, a pebble beach with a campfire ring and two folding chairs. Above, a clear blue sky with one small cloud. Below, the grey planks of the jetty, wet near the edge.",
+   "inside": false,
+   "texts": [],
+   "seed": 1042
+  },
+  {
+   "name": "long-study",
+   "group": "long",
+   "typed": "A Victorian study at night. In front: a mahogany desk with a green banker's lamp, an inkwell and an open letter. Right: a wall of bookshelves with a rolling ladder. Behind: a fireplace of black marble with a clock on the mantel and an open door to a dark hallway. Left: a tall window with heavy red curtains and rain on the glass. Ceiling: dark wood panels with a small brass chandelier. Floor: a Persian rug in red and blue on dark oak boards.",
+   "inside": true,
+   "texts": [],
+   "seed": 1043
+  },
+  {
+   "name": "long-souk",
+   "group": "long",
+   "typed": "A Moroccan souk street in the late afternoon, narrow and covered by a lattice of wooden slats that throws stripes of light on the ground. Stalls on both sides sell brass lanterns, woven rugs in red and indigo, leather slippers and cones of spices. Whitewashed walls rise three storeys with small arched windows and blue shutters. The ground is packed earth with worn stone slabs. At the far end, the street opens onto a small square with a tiled fountain.",
+   "inside": false,
+   "texts": [],
+   "seed": 1044
+  },
+  {
+   "name": "long-ward",
+   "group": "long",
+   "typed": "An abandoned hospital ward with two rows of rusted iron beds, peeling green paint on the walls, broken ceiling tiles hanging down, and a long window at the end letting in grey daylight. A wheelchair stands near the door, papers are scattered on the floor, and an old medicine cabinet with cracked glass stands against the left wall. Moss grows in the corners and a pigeon sits on the window sill.",
+   "inside": true,
+   "texts": [],
+   "seed": 1045
+  },
+  {
+   "name": "long-control-room",
+   "group": "long",
+   "typed": "The control room of a hydroelectric dam, a long hall with a curved wall of analogue dials, switches and green oscilloscope screens from the 1960s. A wide window looks down onto the spillway and the river valley below. The floor is polished terrazzo, there are three swivel chairs at the console, a rotary telephone, a coffee mug, and a big schematic map of the river system on the back wall. Fluorescent tube lights overhead.",
+   "inside": true,
+   "texts": [],
+   "seed": 1046
+  },
+  {
+   "name": "long-courtyard",
+   "group": "long",
+   "typed": "A Tuscan farmhouse courtyard on a summer morning: a stone well in the middle, terracotta pots with lemon trees along the walls, a wooden cart loaded with hay, a stone staircase climbing to a loggia with green shutters, a few chickens near the barn door, and beyond the low wall, rolling hills with cypress trees and vineyards under a clear sky.",
+   "inside": false,
+   "texts": [],
+   "seed": 1047
+  },
+  {
+   "name": "es-cocina",
+   "group": "spanish",
+   "typed": "una cocina de pueblo con una chimenea encendida",
+   "inside": true,
+   "texts": [],
+   "seed": 1048
+  },
+  {
+   "name": "es-plaza",
+   "group": "spanish",
+   "typed": "la plaza mayor de un pueblo castellano",
+   "inside": false,
+   "texts": [],
+   "seed": 1049
+  },
+  {
+   "name": "es-biblioteca",
+   "group": "spanish",
+   "typed": "una biblioteca universitaria con mesas largas de madera",
+   "inside": true,
+   "texts": [],
+   "seed": 1050
+  },
+  {
+   "name": "es-playa",
+   "group": "spanish",
+   "typed": "una playa de Menorca al atardecer",
+   "inside": false,
+   "texts": [],
+   "seed": 1051
+  },
+  {
+   "name": "es-metro",
+   "group": "spanish",
+   "typed": "una estación de metro abandonada",
+   "inside": true,
+   "texts": [],
+   "seed": 1052
+  },
+  {
+   "name": "es-hayedo",
+   "group": "spanish",
+   "typed": "un bosque de hayas en otoño con niebla",
+   "inside": false,
+   "texts": [],
+   "seed": 1053
+  },
+  {
+   "name": "out-beach",
+   "group": "outdoor",
+   "typed": "a tropical beach with palm trees",
+   "inside": false,
+   "texts": [],
+   "seed": 1054
+  },
+  {
+   "name": "out-forest",
+   "group": "outdoor",
+   "typed": "a pine forest with a stream",
+   "inside": false,
+   "texts": [],
+   "seed": 1055
+  },
+  {
+   "name": "out-lisbon",
+   "group": "outdoor",
+   "typed": "a narrow street in Lisbon with a yellow tram",
+   "inside": false,
+   "texts": [],
+   "seed": 1056
+  },
+  {
+   "name": "out-canyon",
+   "group": "outdoor",
+   "typed": "a desert canyon",
+   "inside": false,
+   "texts": [],
+   "seed": 1057
+  },
+  {
+   "name": "out-vineyard",
+   "group": "outdoor",
+   "typed": "a vineyard on a hillside",
+   "inside": false,
+   "texts": [],
+   "seed": 1058
+  },
+  {
+   "name": "out-rooftop",
+   "group": "outdoor",
+   "typed": "a rooftop garden in a big city",
+   "inside": false,
+   "texts": [],
+   "seed": 1059
+  }
+ ]
+}
